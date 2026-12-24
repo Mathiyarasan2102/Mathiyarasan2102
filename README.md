@@ -14,7 +14,7 @@
 MERN Stack Developer with internship experience building and deploying production full-stack web apps. I write clean React frontends, scalable REST APIs, and real-time features. Currently looking for Full Stack / MERN Stack / React Developer roles.
 
 - Built and deployed two full-stack MERN applications during my internship at Least Action Company Pvt. Ltd. (Remote, Oct 2025 – Jan 2026)
-- Exploring Next.js, TypeScript, and AI API integration
+- Open to MERN Stack / Full Stack / React.js / Node.js junior roles - Chennai or remote India - immediate joiner
 
 ### Tech Stack
 
@@ -22,6 +22,14 @@ Frontend: React, Redux Toolkit, JavaScript, Tailwind CSS, HTML5, CSS3
 Backend: Node.js, Express, Socket.io, JWT  
 Database: MongoDB, MySQL  
 Tools: Git, GitHub, Postman, VS Code, Vercel
+
+### Featured Projects
+
+- **ResuForge** — [Live](https://ai-powered-job-application-assistan.vercel.app)
+- **NovaMart** — [Live](https://novamart-mern-ecommerce.vercel.app)
+- **QuickChat** — [Live](https://quick-chat-app-puce.vercel.app)
+- **LuxeEstate** — [Live](https://luxe-estate-real-estate-website-fro.vercel.app)
+- **Lumora** — [Live](https://lumora-photography-cms.vercel.app)
 
 ### Projects
 
